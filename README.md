@@ -7,9 +7,30 @@ The primary focus is not just solving problems, but understanding their underlyi
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Alokkumar78707/leet_365/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Alokkumar78707/leet_365/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Alokkumar78707/leet_365/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Alokkumar78707/leet_365/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Alokkumar78707/leet_365/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Alokkumar78707/leet_365/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Alokkumar78707/leet_365/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Alokkumar78707/leet_365/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
