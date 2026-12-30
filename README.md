@@ -7,6 +7,7 @@ The primary focus is not just solving problems, but understanding their underlyi
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Alokkumar78707/leet_365/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Alokkumar78707/leet_365/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Alokkumar78707/leet_365/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Prefix Sum
@@ -33,4 +34,16 @@ The primary focus is not just solving problems, but understanding their underlyi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Alokkumar78707/leet_365/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Alokkumar78707/leet_365/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Alokkumar78707/leet_365/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Alokkumar78707/leet_365/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
