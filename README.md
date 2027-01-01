@@ -47,4 +47,12 @@ The primary focus is not just solving problems, but understanding their underlyi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Alokkumar78707/leet_365/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Alokkumar78707/leet_365/tree/main/0278-first-bad-version/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Alokkumar78707/leet_365/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
