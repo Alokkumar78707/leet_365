@@ -38,10 +38,12 @@ The primary focus is not just solving problems, but understanding their underlyi
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Alokkumar78707/leet_365/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Alokkumar78707/leet_365/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Alokkumar78707/leet_365/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Alokkumar78707/leet_365/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
