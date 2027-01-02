@@ -1,24 +1,19 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        int large=INT_MIN;
-        int seclarge=INT_MIN;
+        vector<bool> value(9,false);
         for(int i=0;i<s.length();i++){
             int val = s[i]-'0';
-            if (val>=0 && val<=9){
-                if (val>large){
-                    if (val!=large) seclarge = large;
-                    large=val;
-                    
-                }
-                else if (val>seclarge){
-                    if (val!=large) seclarge =val;
-                }
-            }
-           
+            if (val>=0 && val<=9) value[val] =true;
         }
-    
-        return (seclarge==large || seclarge==INT_MIN) ? -1:seclarge;
+        int count=0;
+        for(int i=9;i>=0;i--){
+            if (value[i]==true){
+                count++;
+                if (count==2) return i;
+            }
+        }
+        return -1;
         
     }
 };
